@@ -1,0 +1,15 @@
+# Anypoint Studio
+.mule/
+target/
+.classpath
+.project
+.settings/
+*.class
+
+# Logs
+logs/
+*.log
+
+# IDE
+.idea/
+*.iml
